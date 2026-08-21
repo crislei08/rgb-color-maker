@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">RGB Color Maker</string>
+    <string name="red_channel">Red Channel:</string>
+    <string name="green_channel">Green Channel:</string>
+    <string name="blue_channel">Blue Channel:</string>
+    <string name="create_rgb_color">Create RGB Color</string>
+    <string name="add_two_hexadecimal_characters_between_0_9_a_f_or_a_f_the_for_each_channel">Add two hexadecimal characters between 0-9, A-F or a-f the \'#\' for each channel</string>
+    <string name="create_an_rgb_color">Create An RGB Color</string>
+</resources>
